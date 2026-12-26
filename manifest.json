@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 4,
-  "version": "1.3.0",
+  "revision": 5,
+  "version": "1.4.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -367,6 +367,136 @@
         "type": "modrinth",
         "project": "t6BIRVZn",
         "version": "qTuAZCQt"
+      },
+      "required": true
+    },
+    {
+      "id": "hexal",
+      "name": "Hexal",
+      "source": {
+        "type": "modrinth",
+        "project": "hexal",
+        "version": "PmrRTYFS"
+      },
+      "required": true
+    },
+    {
+      "id": "ars_nouveau",
+      "name": "Ars Nouveau",
+      "source": {
+        "type": "modrinth",
+        "project": "TKB6INcv",
+        "version": "5FicuxZm"
+      },
+      "required": true
+    },
+    {
+      "id": "botania",
+      "name": "Botania",
+      "source": {
+        "type": "modrinth",
+        "project": "pfjLUfGv",
+        "version": "46EOPsdW"
+      },
+      "required": true
+    },
+    {
+      "id": "malum",
+      "name": "Malum",
+      "source": {
+        "type": "modrinth",
+        "project": "jgzwYsAN",
+        "version": "U88VbrNU"
+      },
+      "required": true
+    },
+    {
+      "id": "geckolib",
+      "name": "GeckoLib",
+      "source": {
+        "type": "modrinth",
+        "project": "8BmcQJ2H",
+        "version": "pyB0jIsx"
+      },
+      "required": true
+    },
+    {
+      "id": "mowziesmobs",
+      "name": "Mowzie's Mobs",
+      "source": {
+        "type": "modrinth",
+        "project": "BFbX9xcm",
+        "version": "acYEfsJa"
+      },
+      "required": true
+    },
+    {
+      "id": "yungsapi",
+      "name": "YUNG's API",
+      "source": {
+        "type": "modrinth",
+        "project": "Ua7DFN59",
+        "version": "aMs83SRk"
+      },
+      "required": true
+    },
+    {
+      "id": "yungsbetterdungeons",
+      "name": "YUNG's Better Dungeons",
+      "source": {
+        "type": "modrinth",
+        "project": "o1C1Dkj5",
+        "version": "kPiQ6v4q"
+      },
+      "required": true
+    },
+    {
+      "id": "yungsbettermineshafts",
+      "name": "YUNG's Better Mineshafts",
+      "source": {
+        "type": "modrinth",
+        "project": "HjmxVlSr",
+        "version": "kVO57zxB"
+      },
+      "required": true
+    },
+    {
+      "id": "yungsbetterstrongholds",
+      "name": "YUNG's Better Strongholds",
+      "source": {
+        "type": "modrinth",
+        "project": "kidLKymU",
+        "version": "rwiShgsc"
+      },
+      "required": true
+    },
+    {
+      "id": "thegraveyard",
+      "name": "The Graveyard",
+      "source": {
+        "type": "modrinth",
+        "project": "U1jdQuSf",
+        "version": "Q66WyQ3F"
+      },
+      "required": true
+    },
+    {
+      "id": "blueskies",
+      "name": "Blue Skies",
+      "source": {
+        "type": "modrinth",
+        "project": "DOSy3C4M",
+        "version": "YGq4rvX4"
+      },
+      "required": true
+    },
+    {
+      "id": "undergarden",
+      "name": "The Undergarden",
+      "source": {
+        "type": "modrinth",
+        "project": "Ejfl5qDL",
+        "version": "tVmGgc04"
       },
       "required": true
     }
