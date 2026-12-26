@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "id": "hexcasting",
+  "name": "Hex Casting",
+  "revision": 2,
+  "version": "1.1.0",
+  "minecraft": "1.20.1",
+  "forge": "47.4.32",
+  "java": 17,
+  "memoryMb": 6144,
+  "updateUrl": "https://raw.githubusercontent.com/matveisalamander-source/Hex-Casting-Pack/main/manifest.json",
+  "mods": [
+    {
+      "id": "hexcasting",
+      "name": "Hex Casting",
+      "source": {
+        "type": "modrinth",
+        "project": "nTW3yKrm",
+        "version": "e41256fb"
+      },
+      "required": true
+    },
+    {
+      "id": "paucal",
+      "name": "PAUCAL",
+      "source": {
+        "type": "modrinth",
+        "project": "TZo2wHFe",
+        "version": "HyBiJPtT"
+      },
+      "required": true
+    },
+    {
+      "id": "patchouli",
+      "name": "Patchouli",
+      "source": {
+        "type": "modrinth",
+        "project": "nU0bVIaL",
+        "version": "8Qyw08ld"
+      },
+      "required": true
+    },
+    {
+      "id": "kotlinforforge",
+      "name": "Kotlin for Forge",
+      "source": {
+        "type": "modrinth",
+        "project": "ordsPcFz",
+        "version": "CZYJI3gh"
+      },
+      "required": true
+    },
+    {
+      "id": "caelus",
+      "name": "Caelus API",
+      "source": {
+        "type": "modrinth",
+        "project": "caelus",
+        "version": "mRry0DgY"
+      },
+      "required": true
+    },
+    {
+      "id": "quickskin",
+      "name": "Quick Skin",
+      "source": {
+        "type": "modrinth",
+        "project": "quick-skin",
+        "version": "pzdGuNlO"
+      },
+      "required": true
+    },
+    {
+      "id": "architectury",
+      "name": "Architectury API",
+      "source": {
+        "type": "modrinth",
+        "project": "lhGA9TYQ",
+        "version": "1MKTLiiG"
+      },
+      "required": true
+    },
+    {
+      "id": "inline",
+      "name": "Inline",
+      "source": {
+        "type": "modrinth",
+        "project": "fin1PX4m",
+        "version": "H1jsvy53"
+      },
+      "required": true
+    },
+    {
+      "id": "cloth_config",
+      "name": "Cloth Config API",
+      "source": {
+        "type": "modrinth",
+        "project": "9s6osm5g",
+        "version": "XDxq18VI"
+      },
+      "required": true
+    },
+    {
+      "id": "xaerominimap",
+      "name": "Xaero's Minimap",
+      "source": {
+        "type": "modrinth",
+        "project": "1bokaNcj",
+        "version": "dB6E0CY9"
+      },
+      "required": true
+    },
+    {
+      "id": "xaeroworldmap",
+      "name": "Xaero's World Map",
+      "source": {
+        "type": "modrinth",
+        "project": "NcUtCpym",
+        "version": "KtEupJvB"
+      },
+      "required": true
+    },
+    {
+      "id": "biomesoplenty",
+      "name": "Biomes O' Plenty",
+      "source": {
+        "type": "modrinth",
+        "project": "HXF82T3G",
+        "version": "jxUqRzSD"
+      },
+      "required": true
+    },
+    {
+      "id": "terrablender",
+      "name": "TerraBlender",
+      "source": {
+        "type": "modrinth",
+        "project": "kkmrDlKT",
+        "version": "IfcgopfA"
+      },
+      "required": true
+    },
+    {
+      "id": "glitchcore",
+      "name": "GlitchCore",
+      "source": {
+        "type": "modrinth",
+        "project": "s3dmwKy5",
+        "version": "pbxbv2gj"
+      },
+      "required": true
+    },
+    {
+      "id": "travelersbackpack",
+      "name": "Traveler's Backpack",
+      "source": {
+        "type": "modrinth",
+        "project": "rlloIFEV",
+        "version": "GqbjKYf6"
+      },
+      "required": true
+    },
+    {
+      "id": "curios",
+      "name": "Curios API",
+      "source": {
+        "type": "modrinth",
+        "project": "vvuO3ImH",
+        "version": "IPQlZkz1"
+      },
+      "required": true
+    },
+    {
+      "id": "gravestone",
+      "name": "GraveStone Mod",
+      "source": {
+        "type": "modrinth",
+        "project": "RYtXKJPr",
+        "version": "q9kZE5Xo"
+      },
+      "required": true
+    },
+    {
+      "id": "create",
+      "name": "Create",
+      "source": {
+        "type": "modrinth",
+        "project": "LNytGWDc",
+        "version": "8amzvn9x"
+      },
+      "required": true
+    },
+    {
+      "id": "farmersdelight",
+      "name": "Farmer's Delight",
+      "source": {
+        "type": "modrinth",
+        "project": "R2OftAxM",
+        "version": "SiIpcZzM"
+      },
+      "required": true
+    },
+    {
+      "id": "jei",
+      "name": "Just Enough Items (JEI)",
+      "source": {
+        "type": "modrinth",
+        "project": "u6dRKJwZ",
+        "version": "WTWP98yg"
+      },
+      "required": true
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "source": {
+        "type": "modrinth",
+        "project": "nvQzSEkH",
+        "version": "Fsg63VLw"
+      },
+      "required": true
+    },
+    {
+      "id": "appleskin",
+      "name": "AppleSkin",
+      "source": {
+        "type": "modrinth",
+        "project": "EsAfCjCV",
+        "version": "XdXDExVF"
+      },
+      "required": true
+    }
+  ],
+  "files": []
+}
