@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 2,
-  "version": "1.1.0",
+  "revision": 3,
+  "version": "1.2.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -227,6 +227,96 @@
         "type": "modrinth",
         "project": "EsAfCjCV",
         "version": "XdXDExVF"
+      },
+      "required": true
+    },
+    {
+      "id": "mousetweaks",
+      "name": "Mouse Tweaks",
+      "source": {
+        "type": "modrinth",
+        "project": "aC3cM3Vq",
+        "version": "7JVXOe3K"
+      },
+      "required": true
+    },
+    {
+      "id": "balm",
+      "name": "Balm",
+      "source": {
+        "type": "modrinth",
+        "project": "MBAkmtvl",
+        "version": "dDN38ae7"
+      },
+      "required": true
+    },
+    {
+      "id": "polymorph",
+      "name": "Polymorph",
+      "source": {
+        "type": "modrinth",
+        "project": "polymorph",
+        "version": "UZBKtFyR"
+      },
+      "required": true
+    },
+    {
+      "id": "lootr",
+      "name": "Lootr",
+      "source": {
+        "type": "modrinth",
+        "project": "EltpO5cN",
+        "version": "mWTXC1ZX"
+      },
+      "required": true
+    },
+    {
+      "id": "comforts",
+      "name": "Comforts",
+      "source": {
+        "type": "modrinth",
+        "project": "comforts",
+        "version": "KgzjTw3n"
+      },
+      "required": true
+    },
+    {
+      "id": "modernfix",
+      "name": "ModernFix",
+      "source": {
+        "type": "modrinth",
+        "project": "modernfix",
+        "version": "LIS9Aj7N"
+      },
+      "required": true
+    },
+    {
+      "id": "embeddium",
+      "name": "Embeddium",
+      "source": {
+        "type": "modrinth",
+        "project": "sk9rgfiA",
+        "version": "yhdMA7ca"
+      },
+      "required": true
+    },
+    {
+      "id": "createdeco",
+      "name": "Create Deco",
+      "source": {
+        "type": "modrinth",
+        "project": "sMvUb4Rb",
+        "version": "e9gaSRMd"
+      },
+      "required": true
+    },
+    {
+      "id": "sliceanddice",
+      "name": "Create Slice & Dice",
+      "source": {
+        "type": "modrinth",
+        "project": "GmjmRQ0A",
+        "version": "KWLI8Ng7"
       },
       "required": true
     }
