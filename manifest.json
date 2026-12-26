@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 3,
-  "version": "1.2.0",
+  "revision": 4,
+  "version": "1.3.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -317,6 +317,56 @@
         "type": "modrinth",
         "project": "GmjmRQ0A",
         "version": "KWLI8Ng7"
+      },
+      "required": true
+    },
+    {
+      "id": "macawsfurniture",
+      "name": "Macaw's Furniture",
+      "source": {
+        "type": "modrinth",
+        "project": "dtWC90iB",
+        "version": "eCrCa2xL"
+      },
+      "required": true
+    },
+    {
+      "id": "macawsbridges",
+      "name": "Macaw's Bridges",
+      "source": {
+        "type": "modrinth",
+        "project": "GURcjz8O",
+        "version": "KImk0Oo1"
+      },
+      "required": true
+    },
+    {
+      "id": "macawswindows",
+      "name": "Macaw's Windows",
+      "source": {
+        "type": "modrinth",
+        "project": "macaws-windows",
+        "version": "SSIlzrPf"
+      },
+      "required": true
+    },
+    {
+      "id": "macawsroofs",
+      "name": "Macaw's Roofs",
+      "source": {
+        "type": "modrinth",
+        "project": "B8jaH3P1",
+        "version": "31e80GhE"
+      },
+      "required": true
+    },
+    {
+      "id": "decorativeblocks",
+      "name": "Decorative Blocks",
+      "source": {
+        "type": "modrinth",
+        "project": "t6BIRVZn",
+        "version": "qTuAZCQt"
       },
       "required": true
     }
