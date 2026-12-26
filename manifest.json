@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 7,
-  "version": "1.4.1",
+  "revision": 8,
+  "version": "1.4.2",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -677,6 +677,66 @@
         "type": "modrinth",
         "project": "T8TGycIQ",
         "version": "xavY0MZc"
+      },
+      "required": true
+    },
+    {
+      "id": "naturalist",
+      "name": "Naturalist",
+      "source": {
+        "type": "modrinth",
+        "project": "F8BQNPWX",
+        "version": "b9qy62Lr"
+      },
+      "required": true
+    },
+    {
+      "id": "cookingforblockheads",
+      "name": "Cooking for Blockheads",
+      "source": {
+        "type": "modrinth",
+        "project": "vJnhuDde",
+        "version": "W87tG8sG"
+      },
+      "required": true
+    },
+    {
+      "id": "storagedrawers",
+      "name": "Storage Drawers",
+      "source": {
+        "type": "modrinth",
+        "project": "guitPqEi",
+        "version": "8raubcF4"
+      },
+      "required": true
+    },
+    {
+      "id": "supplementaries",
+      "name": "Supplementaries",
+      "source": {
+        "type": "modrinth",
+        "project": "fFEIiSDQ",
+        "version": "geO7x6Vi"
+      },
+      "required": true
+    },
+    {
+      "id": "athena",
+      "name": "Athena",
+      "source": {
+        "type": "modrinth",
+        "project": "b1ZV3DIJ",
+        "version": "v1rXBDaW"
+      },
+      "required": true
+    },
+    {
+      "id": "chipped",
+      "name": "Chipped",
+      "source": {
+        "type": "modrinth",
+        "project": "BAscRYKm",
+        "version": "pi3f4er3"
       },
       "required": true
     }
