@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 5,
-  "version": "1.4.0",
+  "revision": 6,
+  "version": "1.5.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -497,6 +497,126 @@
         "type": "modrinth",
         "project": "Ejfl5qDL",
         "version": "tVmGgc04"
+      },
+      "required": true
+    },
+    {
+      "id": "artifacts",
+      "name": "Artifacts",
+      "source": {
+        "type": "modrinth",
+        "project": "P0Mu4wcQ",
+        "version": "wvGxoBog"
+      },
+      "required": true
+    },
+    {
+      "id": "create_steam_n_rails",
+      "name": "Create: Steam 'n' Rails",
+      "source": {
+        "type": "modrinth",
+        "project": "ZzjhlDgM",
+        "version": "sWuWpSM1"
+      },
+      "required": true
+    },
+    {
+      "id": "create_bells_whistles",
+      "name": "Create: Bells & Whistles",
+      "source": {
+        "type": "modrinth",
+        "project": "gJ5afkVv",
+        "version": "kW8DoegV"
+      },
+      "required": true
+    },
+    {
+      "id": "create_crafts_additions",
+      "name": "Create Crafts & Additions",
+      "source": {
+        "type": "modrinth",
+        "project": "createaddition",
+        "version": "forge-1.20.1-1.3.3"
+      },
+      "required": true
+    },
+    {
+      "id": "create_new_age",
+      "name": "Create: New Age",
+      "source": {
+        "type": "modrinth",
+        "project": "create-new-age",
+        "version": "7vnwbouk"
+      },
+      "required": true
+    },
+    {
+      "id": "nethersdelight",
+      "name": "Nether's Delight",
+      "source": {
+        "type": "modrinth",
+        "project": "Vv0RM7WN",
+        "version": "MTDQhZd2"
+      },
+      "required": true
+    },
+    {
+      "id": "delightful",
+      "name": "Delightful",
+      "source": {
+        "type": "modrinth",
+        "project": "JtSnhtNJ",
+        "version": "BVRaaYM8"
+      },
+      "required": true
+    },
+    {
+      "id": "quark",
+      "name": "Quark",
+      "source": {
+        "type": "modrinth",
+        "project": "qnQsVE2z",
+        "version": "DijQLauD"
+      },
+      "required": true
+    },
+    {
+      "id": "zeta",
+      "name": "Zeta",
+      "source": {
+        "type": "modrinth",
+        "project": "MVARlG2f",
+        "version": "boj4QtcB"
+      },
+      "required": true
+    },
+    {
+      "id": "moonlight",
+      "name": "Moonlight Lib",
+      "source": {
+        "type": "modrinth",
+        "project": "twkfQtEc",
+        "version": "43kjMXMx"
+      },
+      "required": true
+    },
+    {
+      "id": "functionalstorage",
+      "name": "Functional Storage",
+      "source": {
+        "type": "modrinth",
+        "project": "cO40ZIg3",
+        "version": "XJ0p2eID"
+      },
+      "required": true
+    },
+    {
+      "id": "titanium",
+      "name": "Titanium",
+      "source": {
+        "type": "modrinth",
+        "project": "1Ro7m06l",
+        "version": "LMqbm4db"
       },
       "required": true
     }
