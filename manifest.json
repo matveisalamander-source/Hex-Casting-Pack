@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 6,
-  "version": "1.5.0",
+  "revision": 7,
+  "version": "1.6.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -617,6 +617,36 @@
         "type": "modrinth",
         "project": "1Ro7m06l",
         "version": "LMqbm4db"
+      },
+      "required": true
+    },
+    {
+      "id": "repurposed_structures",
+      "name": "Repurposed Structures",
+      "source": {
+        "type": "modrinth",
+        "project": "QDNS5oAT",
+        "version": "GgUh2Zx7"
+      },
+      "required": true
+    },
+    {
+      "id": "when_dungeons_arise",
+      "name": "When Dungeons Arise",
+      "source": {
+        "type": "modrinth",
+        "project": "when-dungeons-arise",
+        "version": "wiCQJUDT"
+      },
+      "required": true
+    },
+    {
+      "id": "farmers_respite",
+      "name": "Farmer's Respite",
+      "source": {
+        "type": "modrinth",
+        "project": "fasdaXH5",
+        "version": "kucmCxP0"
       },
       "required": true
     }
