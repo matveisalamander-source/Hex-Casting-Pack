@@ -3,7 +3,7 @@
   "id": "hexcasting",
   "name": "Hex Casting",
   "revision": 7,
-  "version": "1.6.0",
+  "version": "1.4.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
