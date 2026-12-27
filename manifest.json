@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 17,
-  "version": "1.6.0",
+  "revision": 18,
+  "version": "1.7.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -977,6 +977,136 @@
         "type": "modrinth",
         "project": "jJfV67b1",
         "version": "lTAAe4sZ"
+      },
+      "required": true
+    },
+    {
+      "id": "the_bumblezone",
+      "name": "The Bumblezone",
+      "source": {
+        "type": "modrinth",
+        "project": "the-bumblezone",
+        "version": "7V9wHMAW"
+      },
+      "required": true
+    },
+    {
+      "id": "lithostitched",
+      "name": "Lithostitched",
+      "source": {
+        "type": "modrinth",
+        "project": "XaDC71GB",
+        "version": "Uqt1Zm1l"
+      },
+      "required": true
+    },
+    {
+      "id": "ctov",
+      "name": "ChoiceTheorem's Overhauled Village",
+      "source": {
+        "type": "modrinth",
+        "project": "fgmhI8kH",
+        "version": "o7mg6MeV"
+      },
+      "required": true
+    },
+    {
+      "id": "regions_unexplored",
+      "name": "Regions Unexplored",
+      "source": {
+        "type": "modrinth",
+        "project": "Tkikq67H",
+        "version": "XTrgsfIB"
+      },
+      "required": true
+    },
+    {
+      "id": "ecologics",
+      "name": "Ecologics",
+      "source": {
+        "type": "modrinth",
+        "project": "NCKpPR0Z",
+        "version": "jB0V9NeZ"
+      },
+      "required": true
+    },
+    {
+      "id": "upgrade_aquatic",
+      "name": "Upgrade Aquatic",
+      "source": {
+        "type": "modrinth",
+        "project": "gTuTFFyz",
+        "version": "nWAYgQaF"
+      },
+      "required": true
+    },
+    {
+      "id": "framedblocks",
+      "name": "FramedBlocks",
+      "source": {
+        "type": "modrinth",
+        "project": "wbgfS34j",
+        "version": "lSiHA1qU"
+      },
+      "required": true
+    },
+    {
+      "id": "another_furniture",
+      "name": "Another Furniture",
+      "source": {
+        "type": "modrinth",
+        "project": "ulloLmqG",
+        "version": "aR6kgnDf"
+      },
+      "required": true
+    },
+    {
+      "id": "macawslights",
+      "name": "Macaw's Lights and Lamps",
+      "source": {
+        "type": "modrinth",
+        "project": "w4an97C2",
+        "version": "H1a9Tx4h"
+      },
+      "required": true
+    },
+    {
+      "id": "macawsdoors",
+      "name": "Macaw's Doors",
+      "source": {
+        "type": "modrinth",
+        "project": "kNxa8z3e",
+        "version": "yP3Gpe6J"
+      },
+      "required": true
+    },
+    {
+      "id": "macawsfences",
+      "name": "Macaw's Fences and Walls",
+      "source": {
+        "type": "modrinth",
+        "project": "GmwLse2I",
+        "version": "HnyfcyJ9"
+      },
+      "required": true
+    },
+    {
+      "id": "macawstrapdoors",
+      "name": "Macaw's Trapdoors",
+      "source": {
+        "type": "modrinth",
+        "project": "n2fvCDlM",
+        "version": "5B4awHaA"
+      },
+      "required": true
+    },
+    {
+      "id": "oceansdelight",
+      "name": "Ocean's Delight",
+      "source": {
+        "type": "modrinth",
+        "project": "DGiq4ZSW",
+        "version": "9jLLNENb"
       },
       "required": true
     }
