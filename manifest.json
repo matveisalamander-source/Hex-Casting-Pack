@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 25,
-  "version": "1.9.4",
+  "revision": 27,
+  "version": "1.9.5",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -1277,6 +1277,16 @@
         "type": "modrinth",
         "project": "deYSo63V",
         "version": "pQ1OCU76"
+      },
+      "required": true
+    },
+    {
+      "id": "quick_pack",
+      "name": "Quick Pack",
+      "source": {
+        "type": "modrinth",
+        "project": "pSISfJ4O",
+        "version": "J1xKoZdQ"
       },
       "required": true
     }
