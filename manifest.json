@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 18,
-  "version": "1.7.0",
+  "revision": 19,
+  "version": "1.8.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -761,16 +761,6 @@
       "required": true
     },
     {
-      "id": "chunkopt",
-      "name": "ChunkOpt",
-      "source": {
-        "type": "modrinth",
-        "project": "zlAhTISt",
-        "version": "2tCB48gZ"
-      },
-      "required": true
-    },
-    {
       "id": "naturesaura",
       "name": "Nature's Aura",
       "source": {
@@ -1109,7 +1099,29 @@
         "version": "9jLLNENb"
       },
       "required": true
+    },
+    {
+      "id": "fastchunkgen",
+      "name": "FastChunkGen",
+      "source": {
+        "type": "curseforge",
+        "project": "1628827",
+        "file": "10557795"
+      },
+      "required": true
     }
   ],
-  "files": []
+  "files": [],
+  "resourcepacks": [
+    {
+      "id": "rtf_extension",
+      "name": "RTF Extension",
+      "source": {
+        "type": "modrinth",
+        "project": "IUa4fOEk",
+        "version": "Jc3ynK1l"
+      },
+      "required": true
+    }
+  ]
 }
