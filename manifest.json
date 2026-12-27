@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 11,
-  "version": "1.4.5",
+  "revision": 12,
+  "version": "1.4.6",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -747,6 +747,16 @@
         "type": "modrinth",
         "project": "uXXizFIs",
         "version": "DG5Fn9Sz"
+      },
+      "required": true
+    },
+    {
+      "id": "amendments",
+      "name": "Amendments",
+      "source": {
+        "type": "modrinth",
+        "project": "6iTJugQR",
+        "version": "nJORWvdh"
       },
       "required": true
     }
