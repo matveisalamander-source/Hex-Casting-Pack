@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 10,
-  "version": "1.4.4",
+  "revision": 11,
+  "version": "1.4.5",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -737,6 +737,16 @@
         "type": "modrinth",
         "project": "BAscRYKm",
         "version": "pi3f4er3"
+      },
+      "required": true
+    },
+    {
+      "id": "ferritecore",
+      "name": "FerriteCore",
+      "source": {
+        "type": "modrinth",
+        "project": "uXXizFIs",
+        "version": "DG5Fn9Sz"
       },
       "required": true
     }
