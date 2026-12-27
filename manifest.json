@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 15,
-  "version": "1.4.9",
+  "revision": 16,
+  "version": "1.5.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -767,6 +767,56 @@
         "type": "modrinth",
         "project": "zlAhTISt",
         "version": "2tCB48gZ"
+      },
+      "required": true
+    },
+    {
+      "id": "naturesaura",
+      "name": "Nature's Aura",
+      "source": {
+        "type": "modrinth",
+        "project": "4cJkN3aF",
+        "version": "8UiPp0gC"
+      },
+      "required": true
+    },
+    {
+      "id": "immersive_weathering",
+      "name": "Immersive Weathering",
+      "source": {
+        "type": "modrinth",
+        "project": "jkskOO9i",
+        "version": "Fl2lADP9"
+      },
+      "required": true
+    },
+    {
+      "id": "friendsandfoes",
+      "name": "Friends&Foes",
+      "source": {
+        "type": "modrinth",
+        "project": "BOCJKD49",
+        "version": "DL6kOjBS"
+      },
+      "required": true
+    },
+    {
+      "id": "integrated_api",
+      "name": "Integrated API",
+      "source": {
+        "type": "modrinth",
+        "project": "V6fKbpBN",
+        "version": "fLTR9qx8"
+      },
+      "required": true
+    },
+    {
+      "id": "idas",
+      "name": "Integrated Dungeons and Structures",
+      "source": {
+        "type": "modrinth",
+        "project": "Z8OZShAU",
+        "version": "TrnmVSvC"
       },
       "required": true
     }
