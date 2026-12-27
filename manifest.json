@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 20,
-  "version": "1.9.0",
+  "revision": 21,
+  "version": "1.9.1",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -297,6 +297,16 @@
         "type": "modrinth",
         "project": "sk9rgfiA",
         "version": "UTbfe5d1"
+      },
+      "required": true
+    },
+    {
+      "id": "oculus",
+      "name": "Oculus",
+      "source": {
+        "type": "modrinth",
+        "project": "GchcoXML",
+        "version": "iQ1SwGc3"
       },
       "required": true
     },
@@ -1142,6 +1152,19 @@
         "version": "Jc3ynK1l"
       },
       "required": true
+    }
+  ],
+  "shaderpacks": [
+    {
+      "id": "potato_shaders",
+      "name": "Potato Shaders",
+      "source": {
+        "type": "modrinth",
+        "project": "WX4iF5Cj",
+        "version": "eFL8xOji"
+      },
+      "required": true,
+      "enabledByDefault": true
     }
   ]
 }
