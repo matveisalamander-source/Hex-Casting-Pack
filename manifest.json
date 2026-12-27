@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 14,
-  "version": "1.4.8",
+  "revision": 15,
+  "version": "1.4.9",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -36,7 +36,7 @@
       "source": {
         "type": "modrinth",
         "project": "nU0bVIaL",
-        "version": "8Qyw08ld"
+        "version": "94dtOLgZ"
       },
       "required": true
     },
@@ -46,7 +46,7 @@
       "source": {
         "type": "modrinth",
         "project": "ordsPcFz",
-        "version": "CZYJI3gh"
+        "version": "mgARHmaN"
       },
       "required": true
     },
@@ -206,7 +206,7 @@
       "source": {
         "type": "modrinth",
         "project": "u6dRKJwZ",
-        "version": "WTWP98yg"
+        "version": "8v3RFqan"
       },
       "required": true
     },
@@ -276,7 +276,7 @@
       "source": {
         "type": "modrinth",
         "project": "comforts",
-        "version": "KgzjTw3n"
+        "version": "gBDsc134"
       },
       "required": true
     },
@@ -285,8 +285,8 @@
       "name": "ModernFix",
       "source": {
         "type": "modrinth",
-        "project": "modernfix",
-        "version": "3tOhOJc4"
+        "project": "nmDcB62a",
+        "version": "GFNpglP1"
       },
       "required": true
     },
@@ -296,7 +296,7 @@
       "source": {
         "type": "modrinth",
         "project": "sk9rgfiA",
-        "version": "FI3Xe9Px"
+        "version": "UTbfe5d1"
       },
       "required": true
     },
@@ -326,7 +326,7 @@
       "source": {
         "type": "modrinth",
         "project": "dtWC90iB",
-        "version": "eCrCa2xL"
+        "version": "mvGf4LNK"
       },
       "required": true
     },
@@ -366,7 +366,7 @@
       "source": {
         "type": "modrinth",
         "project": "t6BIRVZn",
-        "version": "qTuAZCQt"
+        "version": "nGmyeiug"
       },
       "required": true
     },
@@ -396,7 +396,7 @@
       "source": {
         "type": "modrinth",
         "project": "pfjLUfGv",
-        "version": "46EOPsdW"
+        "version": "LzFW92ei"
       },
       "required": true
     },
@@ -416,7 +416,7 @@
       "source": {
         "type": "modrinth",
         "project": "8BmcQJ2H",
-        "version": "pyB0jIsx"
+        "version": "l8N3pwg6"
       },
       "required": true
     },
@@ -436,7 +436,7 @@
       "source": {
         "type": "modrinth",
         "project": "Ua7DFN59",
-        "version": "aMs83SRk"
+        "version": "PJOYAmAs"
       },
       "required": true
     },
@@ -476,7 +476,7 @@
       "source": {
         "type": "modrinth",
         "project": "U1jdQuSf",
-        "version": "Q66WyQ3F"
+        "version": "MSk4YVNp"
       },
       "required": true
     },
@@ -566,7 +566,7 @@
       "source": {
         "type": "modrinth",
         "project": "JtSnhtNJ",
-        "version": "BVRaaYM8"
+        "version": "HbEQIqIu"
       },
       "required": true
     },
@@ -586,7 +586,7 @@
       "source": {
         "type": "modrinth",
         "project": "MVARlG2f",
-        "version": "boj4QtcB"
+        "version": "mSER3jBI"
       },
       "required": true
     },
@@ -596,7 +596,7 @@
       "source": {
         "type": "modrinth",
         "project": "twkfQtEc",
-        "version": "43kjMXMx"
+        "version": "BNR06GEA"
       },
       "required": true
     },
@@ -636,7 +636,7 @@
       "source": {
         "type": "modrinth",
         "project": "when-dungeons-arise",
-        "version": "wiCQJUDT"
+        "version": "6hQpx5Tc"
       },
       "required": true
     },
@@ -696,7 +696,7 @@
       "source": {
         "type": "modrinth",
         "project": "vJnhuDde",
-        "version": "W87tG8sG"
+        "version": "TnEc2M44"
       },
       "required": true
     },
@@ -706,7 +706,7 @@
       "source": {
         "type": "modrinth",
         "project": "guitPqEi",
-        "version": "8raubcF4"
+        "version": "53npfO5m"
       },
       "required": true
     },
@@ -726,7 +726,7 @@
       "source": {
         "type": "modrinth",
         "project": "b1ZV3DIJ",
-        "version": "v1rXBDaW"
+        "version": "DULOQFj7"
       },
       "required": true
     },
