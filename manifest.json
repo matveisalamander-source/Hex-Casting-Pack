@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 19,
-  "version": "1.8.0",
+  "revision": 20,
+  "version": "1.9.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -1107,6 +1107,26 @@
         "type": "curseforge",
         "project": "1628827",
         "file": "10557795"
+      },
+      "required": true
+    },
+    {
+      "id": "zambielib",
+      "name": "ZambieLib",
+      "source": {
+        "type": "modrinth",
+        "project": "ax5T2Swr",
+        "version": "SkT453Qn"
+      },
+      "required": true
+    },
+    {
+      "id": "discordrpc",
+      "name": "DiscordPresence",
+      "source": {
+        "type": "modrinth",
+        "project": "A8WM17FM",
+        "version": "D6LexlFY"
       },
       "required": true
     }
