@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 9,
-  "version": "1.4.3",
+  "revision": 10,
+  "version": "1.4.4",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -296,7 +296,7 @@
       "source": {
         "type": "modrinth",
         "project": "sk9rgfiA",
-        "version": "yhdMA7ca"
+        "version": "FI3Xe9Px"
       },
       "required": true
     },
@@ -386,7 +386,7 @@
       "source": {
         "type": "modrinth",
         "project": "TKB6INcv",
-        "version": "5FicuxZm"
+        "version": "Hw2aD01e"
       },
       "required": true
     },
@@ -496,7 +496,7 @@
       "source": {
         "type": "modrinth",
         "project": "Ejfl5qDL",
-        "version": "tVmGgc04"
+        "version": "pXfmvzA9"
       },
       "required": true
     },
