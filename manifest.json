@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 21,
-  "version": "1.9.1",
+  "revision": 22,
+  "version": "1.9.2",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -1137,6 +1137,36 @@
         "type": "modrinth",
         "project": "A8WM17FM",
         "version": "D6LexlFY"
+      },
+      "required": true
+    },
+    {
+      "id": "mezzconfig",
+      "name": "MezzConfig",
+      "source": {
+        "type": "modrinth",
+        "project": "7tEfOcA7",
+        "version": "wcPo3ErK"
+      },
+      "required": true
+    },
+    {
+      "id": "jeioptimizer",
+      "name": "JEIOptimizer",
+      "source": {
+        "type": "modrinth",
+        "project": "GRvMb5oF",
+        "version": "jrHdjmQb"
+      },
+      "required": true
+    },
+    {
+      "id": "flerovium",
+      "name": "Flerovium",
+      "source": {
+        "type": "modrinth",
+        "project": "4Rh1Mobu",
+        "version": "nBTmGp0v"
       },
       "required": true
     }
