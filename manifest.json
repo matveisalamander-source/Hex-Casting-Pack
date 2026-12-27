@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "hexcasting",
-  "name": "Hex Casting",
-  "revision": 23,
-  "version": "1.9.3",
+  "name": "Arcana",
+  "revision": 24,
+  "version": "1.9.4",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -1227,6 +1227,46 @@
         "type": "modrinth",
         "project": "rOY9XqdO",
         "version": "fZ9eDToF"
+      },
+      "required": true
+    },
+    {
+      "id": "konkrete",
+      "name": "Konkrete",
+      "source": {
+        "type": "modrinth",
+        "project": "J81TRJWm",
+        "version": "skYziQQL"
+      },
+      "required": true
+    },
+    {
+      "id": "melody",
+      "name": "Melody",
+      "source": {
+        "type": "modrinth",
+        "project": "CVT4pFB2",
+        "version": "lJlW5r8R"
+      },
+      "required": true
+    },
+    {
+      "id": "fancymenu",
+      "name": "FancyMenu",
+      "source": {
+        "type": "modrinth",
+        "project": "Wq5SjeWM",
+        "version": "4VcHUFQp"
+      },
+      "required": true
+    },
+    {
+      "id": "drippy_loading_screen",
+      "name": "Drippy Loading Screen",
+      "source": {
+        "type": "modrinth",
+        "project": "v3CYg2V9",
+        "version": "uqctAyKu"
       },
       "required": true
     }
