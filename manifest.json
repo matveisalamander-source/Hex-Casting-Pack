@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 16,
-  "version": "1.5.0",
+  "revision": 17,
+  "version": "1.6.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -817,6 +817,166 @@
         "type": "modrinth",
         "project": "Z8OZShAU",
         "version": "TrnmVSvC"
+      },
+      "required": true
+    },
+    {
+      "id": "spawn",
+      "name": "Spawn",
+      "source": {
+        "type": "modrinth",
+        "project": "rex9wwpz",
+        "version": "Iw5SeMQX"
+      },
+      "required": true
+    },
+    {
+      "id": "tectonic",
+      "name": "Tectonic",
+      "source": {
+        "type": "modrinth",
+        "project": "lWDHr9jE",
+        "version": "8xLhtkYk"
+      },
+      "required": true
+    },
+    {
+      "id": "ambientadditions",
+      "name": "Ambient Additions",
+      "source": {
+        "type": "modrinth",
+        "project": "EdXRAo60",
+        "version": "qS9iPSDF"
+      },
+      "required": true
+    },
+    {
+      "id": "hexerei",
+      "name": "Hexerei",
+      "source": {
+        "type": "modrinth",
+        "project": "IQSOHVhI",
+        "version": "1DZLciOu"
+      },
+      "required": true
+    },
+    {
+      "id": "handcrafted",
+      "name": "Handcrafted",
+      "source": {
+        "type": "modrinth",
+        "project": "pJmCFF0p",
+        "version": "N7wZwOFy"
+      },
+      "required": true
+    },
+    {
+      "id": "farmcharm",
+      "name": "[Let's Do] Farm & Charm",
+      "source": {
+        "type": "modrinth",
+        "project": "HJetCzWo",
+        "version": "9fzY3YV6"
+      },
+      "required": true
+    },
+    {
+      "id": "doapi",
+      "name": "[Let's Do] API",
+      "source": {
+        "type": "modrinth",
+        "project": "4XJZeZbM",
+        "version": "XH19GNFf"
+      },
+      "required": true
+    },
+    {
+      "id": "create_food",
+      "name": "Create: Food",
+      "source": {
+        "type": "modrinth",
+        "project": "4HnO3el1",
+        "version": "xUypaq2u"
+      },
+      "required": true
+    },
+    {
+      "id": "create_enchantment_industry",
+      "name": "Create: Enchantment Industry",
+      "source": {
+        "type": "modrinth",
+        "project": "JWGBpFUP",
+        "version": "caLmFTZ1"
+      },
+      "required": true
+    },
+    {
+      "id": "yungsbetteroceanmonuments",
+      "name": "YUNG's Better Ocean Monuments",
+      "source": {
+        "type": "modrinth",
+        "project": "3dT9sgt4",
+        "version": "SN4iZ7wf"
+      },
+      "required": true
+    },
+    {
+      "id": "yungsbetterwitchhuts",
+      "name": "YUNG's Better Witch Huts",
+      "source": {
+        "type": "modrinth",
+        "project": "t5FRdP87",
+        "version": "EuHx0coi"
+      },
+      "required": true
+    },
+    {
+      "id": "yungsbetternetherfortresses",
+      "name": "YUNG's Better Nether Fortresses",
+      "source": {
+        "type": "modrinth",
+        "project": "Z2mXHnxP",
+        "version": "2nUEz0zq"
+      },
+      "required": true
+    },
+    {
+      "id": "yungsbetterdeserttemples",
+      "name": "YUNG's Better Desert Temples",
+      "source": {
+        "type": "modrinth",
+        "project": "XNlO7sBv",
+        "version": "4a8fruuc"
+      },
+      "required": true
+    },
+    {
+      "id": "yungsbetterjungletemples",
+      "name": "YUNG's Better Jungle Temples",
+      "source": {
+        "type": "modrinth",
+        "project": "z9Ve58Ih",
+        "version": "kvifUaXe"
+      },
+      "required": true
+    },
+    {
+      "id": "alexsmobs",
+      "name": "Alex's Mobs",
+      "source": {
+        "type": "modrinth",
+        "project": "2cMuAZAp",
+        "version": "XoIASRVU"
+      },
+      "required": true
+    },
+    {
+      "id": "citadel",
+      "name": "Citadel",
+      "source": {
+        "type": "modrinth",
+        "project": "jJfV67b1",
+        "version": "lTAAe4sZ"
       },
       "required": true
     }
