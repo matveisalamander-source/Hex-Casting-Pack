@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Hex Casting",
-  "revision": 22,
-  "version": "1.9.2",
+  "revision": 23,
+  "version": "1.9.3",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -1167,6 +1167,66 @@
         "type": "modrinth",
         "project": "4Rh1Mobu",
         "version": "nBTmGp0v"
+      },
+      "required": true
+    },
+    {
+      "id": "placebo",
+      "name": "Placebo",
+      "source": {
+        "type": "modrinth",
+        "project": "tCkE8p2N",
+        "version": "6SkuAGoz"
+      },
+      "required": true
+    },
+    {
+      "id": "apothic_attributes",
+      "name": "Apothic Attributes",
+      "source": {
+        "type": "modrinth",
+        "project": "DGaH8Rh0",
+        "version": "fwL9CWGd"
+      },
+      "required": true
+    },
+    {
+      "id": "apotheosis",
+      "name": "Apotheosis",
+      "source": {
+        "type": "modrinth",
+        "project": "rqFWfVlz",
+        "version": "tT3CLYvK"
+      },
+      "required": true
+    },
+    {
+      "id": "playeranimator",
+      "name": "Player Animator",
+      "source": {
+        "type": "modrinth",
+        "project": "gedNE4y2",
+        "version": "xe2EVE6q"
+      },
+      "required": true
+    },
+    {
+      "id": "emotecraft",
+      "name": "Emotecraft",
+      "source": {
+        "type": "modrinth",
+        "project": "pZ2wrerK",
+        "version": "2f5mEUPY"
+      },
+      "required": true
+    },
+    {
+      "id": "better_zoom",
+      "name": "Better Zoom",
+      "source": {
+        "type": "modrinth",
+        "project": "rOY9XqdO",
+        "version": "fZ9eDToF"
       },
       "required": true
     }
