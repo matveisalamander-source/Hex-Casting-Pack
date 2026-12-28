@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 42,
-  "version": "1.9.10",
+  "revision": 43,
+  "version": "2.0.0",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -166,7 +166,7 @@
       "source": {
         "type": "modrinth",
         "project": "vvuO3ImH",
-        "version": "IPQlZkz1"
+        "version": "aFw6K2Jy"
       },
       "required": true
     },
@@ -1336,6 +1336,96 @@
         "type": "modrinth",
         "project": "HSfsxuTo",
         "version": "oyrAnNG8"
+      },
+      "required": true
+    },
+    {
+      "id": "moogs_structure_lib",
+      "name": "Moog's Structure Lib",
+      "source": {
+        "type": "modrinth",
+        "project": "1oUDhxuy",
+        "version": "ihlvUitE"
+      },
+      "required": true
+    },
+    {
+      "id": "moogs_voyager_structures",
+      "name": "MVS - Moog's Voyager Structures",
+      "source": {
+        "type": "modrinth",
+        "project": "OQAgZMH1",
+        "version": "SDoFSlpx"
+      },
+      "required": true
+    },
+    {
+      "id": "more_villagers",
+      "name": "More Villagers",
+      "source": {
+        "type": "modrinth",
+        "project": "ghTSyem0",
+        "version": "3BzuQynG"
+      },
+      "required": true
+    },
+    {
+      "id": "macaws_paths",
+      "name": "Macaw's Paths and Pavings",
+      "source": {
+        "type": "modrinth",
+        "project": "VRLhWB91",
+        "version": "yHkcTSFb"
+      },
+      "required": true
+    },
+    {
+      "id": "carry_on",
+      "name": "Carry On",
+      "source": {
+        "type": "modrinth",
+        "project": "joEfVgkn",
+        "version": "ZB4PFIjQ"
+      },
+      "required": true
+    },
+    {
+      "id": "create_connected",
+      "name": "Create: Connected",
+      "source": {
+        "type": "modrinth",
+        "project": "Vg5TIO6d",
+        "version": "WVKJEmNH"
+      },
+      "required": true
+    },
+    {
+      "id": "create_interiors",
+      "name": "Create: Interiors",
+      "source": {
+        "type": "modrinth",
+        "project": "r4Knci2k",
+        "version": "3Gpm5qDT"
+      },
+      "required": true
+    },
+    {
+      "id": "modonomicon",
+      "name": "Modonomicon",
+      "source": {
+        "type": "modrinth",
+        "project": "692GClaE",
+        "version": "J0YtwRxM"
+      },
+      "required": true
+    },
+    {
+      "id": "theurgy",
+      "name": "Theurgy",
+      "source": {
+        "type": "modrinth",
+        "project": "uOVMgoil",
+        "version": "S2zk9FAW"
       },
       "required": true
     }
