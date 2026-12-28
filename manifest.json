@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 41,
-  "version": "1.9.9",
+  "revision": 42,
+  "version": "1.9.10",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -1325,7 +1325,7 @@
       "source": {
         "type": "modrinth",
         "project": "DjLobEOy",
-        "version": "avrYXbs7"
+        "version": "7ZwnSrVW"
       },
       "required": true
     },
@@ -1335,7 +1335,7 @@
       "source": {
         "type": "modrinth",
         "project": "HSfsxuTo",
-        "version": "xP7Y8ZmO"
+        "version": "oyrAnNG8"
       },
       "required": true
     }
