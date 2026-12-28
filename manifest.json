@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 31,
+  "revision": 32,
   "version": "1.9.8",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
@@ -1286,6 +1286,16 @@
       "source": {
         "type": "bundled",
         "resource": "lan_properties"
+      },
+      "required": true
+    },
+    {
+      "id": "create_dragons_plus",
+      "name": "Create: Dragons Plus",
+      "source": {
+        "type": "modrinth",
+        "project": "dzb1a5WV",
+        "version": "eMalpJtP"
       },
       "required": true
     }
