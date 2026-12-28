@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 29,
+  "revision": 30,
   "version": "1.9.8",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
@@ -64,9 +64,9 @@
       "id": "quickskin",
       "name": "Quick Skin",
       "source": {
-        "type": "modrinth",
-        "project": "quick-skin",
-        "version": "pzdGuNlO"
+        "type": "curseforge",
+        "project": "1323980",
+        "file": "10513390"
       },
       "required": true
     },
@@ -146,7 +146,7 @@
       "source": {
         "type": "modrinth",
         "project": "s3dmwKy5",
-        "version": "pbxbv2gj"
+        "version": "pYPZ5MNI"
       },
       "required": true
     },
@@ -256,7 +256,7 @@
       "source": {
         "type": "modrinth",
         "project": "polymorph",
-        "version": "UZBKtFyR"
+        "version": "5lNATnbO"
       },
       "required": true
     },
@@ -636,7 +636,7 @@
       "source": {
         "type": "modrinth",
         "project": "1Ro7m06l",
-        "version": "LMqbm4db"
+        "version": "Hiz07O4L"
       },
       "required": true
     },
@@ -816,7 +816,7 @@
       "source": {
         "type": "modrinth",
         "project": "V6fKbpBN",
-        "version": "fLTR9qx8"
+        "version": "JJrPQ92w"
       },
       "required": true
     },
@@ -824,9 +824,9 @@
       "id": "idas",
       "name": "Integrated Dungeons and Structures",
       "source": {
-        "type": "modrinth",
-        "project": "Z8OZShAU",
-        "version": "TrnmVSvC"
+        "type": "curseforge",
+        "project": "605375",
+        "file": "7787515"
       },
       "required": true
     },
@@ -846,7 +846,7 @@
       "source": {
         "type": "modrinth",
         "project": "lWDHr9jE",
-        "version": "8xLhtkYk"
+        "version": "KLmvRxwh"
       },
       "required": true
     },
@@ -856,7 +856,7 @@
       "source": {
         "type": "modrinth",
         "project": "EdXRAo60",
-        "version": "qS9iPSDF"
+        "version": "3EGLyzXD"
       },
       "required": true
     },
@@ -864,9 +864,9 @@
       "id": "hexerei",
       "name": "Hexerei",
       "source": {
-        "type": "modrinth",
-        "project": "IQSOHVhI",
-        "version": "1DZLciOu"
+        "type": "curseforge",
+        "project": "548599",
+        "file": "6314111"
       },
       "required": true
     },
@@ -896,7 +896,7 @@
       "source": {
         "type": "modrinth",
         "project": "4XJZeZbM",
-        "version": "XH19GNFf"
+        "version": "uEaTMht9"
       },
       "required": true
     },
@@ -936,7 +936,7 @@
       "source": {
         "type": "modrinth",
         "project": "t5FRdP87",
-        "version": "EuHx0coi"
+        "version": "mwlYB7rq"
       },
       "required": true
     },
@@ -954,9 +954,9 @@
       "id": "yungsbetterdeserttemples",
       "name": "YUNG's Better Desert Temples",
       "source": {
-        "type": "modrinth",
-        "project": "XNlO7sBv",
-        "version": "4a8fruuc"
+        "type": "curseforge",
+        "project": "631016",
+        "file": "4769439"
       },
       "required": true
     },
@@ -964,9 +964,9 @@
       "id": "yungsbetterjungletemples",
       "name": "YUNG's Better Jungle Temples",
       "source": {
-        "type": "modrinth",
-        "project": "z9Ve58Ih",
-        "version": "kvifUaXe"
+        "type": "curseforge",
+        "project": "897669",
+        "file": "5331760"
       },
       "required": true
     },
@@ -1066,7 +1066,7 @@
       "source": {
         "type": "modrinth",
         "project": "ulloLmqG",
-        "version": "aR6kgnDf"
+        "version": "S9tNKT5R"
       },
       "required": true
     },
@@ -1084,9 +1084,9 @@
       "id": "macawsdoors",
       "name": "Macaw's Doors",
       "source": {
-        "type": "modrinth",
-        "project": "kNxa8z3e",
-        "version": "yP3Gpe6J"
+        "type": "curseforge",
+        "project": "378646",
+        "file": "7618714"
       },
       "required": true
     },
@@ -1146,7 +1146,7 @@
       "source": {
         "type": "modrinth",
         "project": "A8WM17FM",
-        "version": "D6LexlFY"
+        "version": "WOwTcdgP"
       },
       "required": true
     },
@@ -1156,7 +1156,7 @@
       "source": {
         "type": "modrinth",
         "project": "7tEfOcA7",
-        "version": "wcPo3ErK"
+        "version": "Jwr2EwNV"
       },
       "required": true
     },
