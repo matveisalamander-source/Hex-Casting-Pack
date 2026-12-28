@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 37,
+  "revision": 38,
   "version": "1.9.8",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
@@ -587,26 +587,6 @@
         "type": "modrinth",
         "project": "JtSnhtNJ",
         "version": "HbEQIqIu"
-      },
-      "required": true
-    },
-    {
-      "id": "quark",
-      "name": "Quark",
-      "source": {
-        "type": "modrinth",
-        "project": "qnQsVE2z",
-        "version": "DijQLauD"
-      },
-      "required": true
-    },
-    {
-      "id": "zeta",
-      "name": "Zeta",
-      "source": {
-        "type": "modrinth",
-        "project": "MVARlG2f",
-        "version": "mSER3jBI"
       },
       "required": true
     },
