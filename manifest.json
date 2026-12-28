@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 30,
+  "revision": 31,
   "version": "1.9.8",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
@@ -914,9 +914,9 @@
       "id": "create_enchantment_industry",
       "name": "Create: Enchantment Industry",
       "source": {
-        "type": "modrinth",
-        "project": "JWGBpFUP",
-        "version": "caLmFTZ1"
+        "type": "curseforge",
+        "project": "688768",
+        "file": "10671354"
       },
       "required": true
     },
@@ -994,9 +994,9 @@
       "id": "the_bumblezone",
       "name": "The Bumblezone",
       "source": {
-        "type": "modrinth",
-        "project": "the-bumblezone",
-        "version": "7V9wHMAW"
+        "type": "curseforge",
+        "project": "362479",
+        "file": "10627417"
       },
       "required": true
     },
