@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 40,
-  "version": "1.9.8",
+  "revision": 41,
+  "version": "1.9.9",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -1296,6 +1296,46 @@
         "type": "modrinth",
         "project": "fuuu3xnx",
         "version": "PM9yAW1G"
+      },
+      "required": true
+    },
+    {
+      "id": "dungeons_enhanced",
+      "name": "Dungeons Enhanced",
+      "source": {
+        "type": "modrinth",
+        "project": "3IAJcJXa",
+        "version": "9SSVYA1L"
+      },
+      "required": true
+    },
+    {
+      "id": "cristel_lib",
+      "name": "Cristel Lib",
+      "source": {
+        "type": "modrinth",
+        "project": "cl223EMc",
+        "version": "DOsSK4NK"
+      },
+      "required": true
+    },
+    {
+      "id": "towns_and_towers",
+      "name": "Towns and Towers",
+      "source": {
+        "type": "modrinth",
+        "project": "DjLobEOy",
+        "version": "avrYXbs7"
+      },
+      "required": true
+    },
+    {
+      "id": "explorify",
+      "name": "Explorify",
+      "source": {
+        "type": "modrinth",
+        "project": "HSfsxuTo",
+        "version": "xP7Y8ZmO"
       },
       "required": true
     }
