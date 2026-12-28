@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 38,
+  "revision": 39,
   "version": "1.9.8",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
@@ -1276,6 +1276,36 @@
         "type": "modrinth",
         "project": "dzb1a5WV",
         "version": "DUKDBeXp"
+      },
+      "required": true
+    },
+    {
+      "id": "controlling",
+      "name": "Controlling",
+      "source": {
+        "type": "modrinth",
+        "project": "xv94TkTM",
+        "version": "LH6Bi6Am"
+      },
+      "required": true
+    },
+    {
+      "id": "entity_culling",
+      "name": "Entity Culling",
+      "source": {
+        "type": "modrinth",
+        "project": "NNAgCjsB",
+        "version": "cpYS7AdN"
+      },
+      "required": true
+    },
+    {
+      "id": "clumps",
+      "name": "Clumps",
+      "source": {
+        "type": "modrinth",
+        "project": "Wnxd13zP",
+        "version": "nAHGB5ls"
       },
       "required": true
     }
