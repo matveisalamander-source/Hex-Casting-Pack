@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 35,
+  "revision": 36,
   "version": "1.9.8",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
@@ -824,9 +824,9 @@
       "id": "idas",
       "name": "Integrated Dungeons and Structures",
       "source": {
-        "type": "curseforge",
-        "project": "605375",
-        "file": "7787515"
+        "type": "modrinth",
+        "project": "Z8OZShAU",
+        "version": "mgwwWo3b"
       },
       "required": true
     },
@@ -864,9 +864,9 @@
       "id": "hexerei",
       "name": "Hexerei",
       "source": {
-        "type": "curseforge",
-        "project": "548599",
-        "file": "6314111"
+        "type": "modrinth",
+        "project": "IQSOHVhI",
+        "version": "z5SfvrzM"
       },
       "required": true
     },
@@ -914,9 +914,9 @@
       "id": "create_enchantment_industry",
       "name": "Create: Enchantment Industry",
       "source": {
-        "type": "curseforge",
-        "project": "688768",
-        "file": "10671354"
+        "type": "modrinth",
+        "project": "JWGBpFUP",
+        "version": "dGCgZo1F"
       },
       "required": true
     },
@@ -954,9 +954,9 @@
       "id": "yungsbetterdeserttemples",
       "name": "YUNG's Better Desert Temples",
       "source": {
-        "type": "curseforge",
-        "project": "631016",
-        "file": "4769439"
+        "type": "modrinth",
+        "project": "XNlO7sBv",
+        "version": "lRK2ZA9U"
       },
       "required": true
     },
@@ -964,9 +964,9 @@
       "id": "yungsbetterjungletemples",
       "name": "YUNG's Better Jungle Temples",
       "source": {
-        "type": "curseforge",
-        "project": "897669",
-        "file": "5331760"
+        "type": "modrinth",
+        "project": "z9Ve58Ih",
+        "version": "CXQc6EnZ"
       },
       "required": true
     },
@@ -994,9 +994,9 @@
       "id": "the_bumblezone",
       "name": "The Bumblezone",
       "source": {
-        "type": "curseforge",
-        "project": "362479",
-        "file": "10627417"
+        "type": "modrinth",
+        "project": "38tpSycf",
+        "version": "dsAwW0Ad"
       },
       "required": true
     },
