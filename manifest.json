@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 36,
+  "revision": 37,
   "version": "1.9.8",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
@@ -64,9 +64,9 @@
       "id": "quickskin",
       "name": "Quick Skin",
       "source": {
-        "type": "curseforge",
-        "project": "1323980",
-        "file": "10513390"
+        "type": "modrinth",
+        "project": "zAIE84Ch",
+        "version": "SZaRMnLj"
       },
       "required": true
     },
@@ -1084,9 +1084,9 @@
       "id": "macawsdoors",
       "name": "Macaw's Doors",
       "source": {
-        "type": "curseforge",
-        "project": "378646",
-        "file": "7618714"
+        "type": "modrinth",
+        "project": "kNxa8z3e",
+        "version": "n8BlIUm3"
       },
       "required": true
     },
