@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 39,
+  "revision": 40,
   "version": "1.9.8",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
@@ -791,26 +791,6 @@
       "required": true
     },
     {
-      "id": "integrated_api",
-      "name": "Integrated API",
-      "source": {
-        "type": "modrinth",
-        "project": "V6fKbpBN",
-        "version": "JJrPQ92w"
-      },
-      "required": true
-    },
-    {
-      "id": "idas",
-      "name": "Integrated Dungeons and Structures",
-      "source": {
-        "type": "modrinth",
-        "project": "Z8OZShAU",
-        "version": "mgwwWo3b"
-      },
-      "required": true
-    },
-    {
       "id": "spawn",
       "name": "Spawn",
       "source": {
@@ -1306,6 +1286,16 @@
         "type": "modrinth",
         "project": "Wnxd13zP",
         "version": "nAHGB5ls"
+      },
+      "required": true
+    },
+    {
+      "id": "searchables",
+      "name": "Searchables",
+      "source": {
+        "type": "modrinth",
+        "project": "fuuu3xnx",
+        "version": "PM9yAW1G"
       },
       "required": true
     }
