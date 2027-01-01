@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 48,
+  "revision": 49,
   "version": "2.0.1",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
@@ -857,16 +857,6 @@
         "type": "modrinth",
         "project": "4XJZeZbM",
         "version": "uEaTMht9"
-      },
-      "required": true
-    },
-    {
-      "id": "create_food",
-      "name": "Create: Food",
-      "source": {
-        "type": "modrinth",
-        "project": "4HnO3el1",
-        "version": "xUypaq2u"
       },
       "required": true
     },
