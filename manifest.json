@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "hexcasting",
   "name": "Arcana",
-  "revision": 49,
-  "version": "2.0.1",
+  "revision": 50,
+  "version": "2.0.2",
   "minecraft": "1.20.1",
   "forge": "47.4.32",
   "java": 17,
@@ -401,16 +401,6 @@
       "required": true
     },
     {
-      "id": "ars_nouveau",
-      "name": "Ars Nouveau",
-      "source": {
-        "type": "modrinth",
-        "project": "TKB6INcv",
-        "version": "Hw2aD01e"
-      },
-      "required": true
-    },
-    {
       "id": "botania",
       "name": "Botania",
       "source": {
@@ -757,16 +747,6 @@
         "type": "modrinth",
         "project": "6iTJugQR",
         "version": "nJORWvdh"
-      },
-      "required": true
-    },
-    {
-      "id": "naturesaura",
-      "name": "Nature's Aura",
-      "source": {
-        "type": "modrinth",
-        "project": "4cJkN3aF",
-        "version": "8UiPp0gC"
       },
       "required": true
     },
@@ -1418,9 +1398,37 @@
         "version": "lzVmNYnI"
       },
       "required": true
+    },
+    {
+      "id": "inventoryprofilesnext",
+      "name": "Inventory Profiles Next",
+      "source": {
+        "type": "modrinth",
+        "project": "O7RBXm3n",
+        "version": "CrtAI3P9"
+      },
+      "required": true
+    },
+    {
+      "id": "libipn",
+      "name": "libIPN",
+      "source": {
+        "type": "modrinth",
+        "project": "onSQdWhM",
+        "version": "9nOJu1y9"
+      },
+      "required": true
     }
   ],
-  "files": [],
+  "files": [
+    {
+      "path": "config/inventoryprofilesnext/inventoryprofiles.json",
+      "url": "https://raw.githubusercontent.com/matveisalamander-source/Hex-Casting-Pack/main/config/inventoryprofilesnext/inventoryprofiles.json",
+      "size": 579,
+      "sha1": "4121e7540c3c7922ac6a651901b3f684d1c046c3",
+      "overwrite": false
+    }
+  ],
   "resourcepacks": [
     {
       "id": "rtf_extension",
